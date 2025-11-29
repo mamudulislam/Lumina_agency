@@ -26,7 +26,7 @@ const Hero: React.FC = () => {
           {/* Headline */}
           <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-[1.05] mb-8 tracking-tight text-white">
             Designing the <br />
-            <span className="relative inline-block text-transparent bg-clip-text bg-gradient-to-r from-brand-300 via-brand-500 to-violet-500">
+            <span className="relative inline-block text-transparent bg-clip-text bg-gradient-to-r from-brand-300 via-brand-500 text-white to-violet-500">
               Future of Digital
               <div className="absolute -bottom-2 left-0 w-full h-[6px] bg-brand-500/30 blur-lg rounded-full"></div>
             </span>

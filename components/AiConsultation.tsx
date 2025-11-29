@@ -39,7 +39,7 @@ const AiConsultation: React.FC = () => {
             <div className="flex-1 lg:max-w-xl">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 text-brand-300 text-xs font-bold uppercase tracking-wider mb-8 border border-brand-500/20">
                 <Sparkles size={14} className="animate-pulse" />
-                Powered by Gemini 2.5
+                Powered by LuminaAI
               </div>
               <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-white leading-tight">
                 Validate your idea <br />
